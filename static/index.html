@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17324D">
+  <meta name="description" content="منصة عرض تجريبية للخدمات والمعلومات في محافظة مطروح.">
+  <title>خدمات مطروح | منصة الخدمات الرقمية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <link rel="stylesheet" href="/static/styles.css?v=3">
+</head>
+<body>
+  <div class="prototype-strip"><span class="status-dot"></span> نسخة تجريبية غير تابعة رسميًا لمحافظة مطروح</div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="خدمات مطروح، الرئيسية">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M24 4 42 14v20L24 44 6 34V14L24 4Z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M11 28c5-1 8-7 13-7s8 6 13 7M11 34c5-1 8-7 13-7s8 6 13 7M17 15h14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+        </span>
+        <span><strong>خدمات مطروح</strong><small>منصة الخدمات الرقمية</small></span>
+      </a>
+      <button class="language-toggle" id="languageToggle" type="button" lang="en" aria-label="Switch language to English">EN</button>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false"><span aria-hidden="true">☰</span></button>
+      <nav class="main-nav" id="mainNav" aria-label="التنقل الرئيسي">
+        <a href="#home">الرئيسية</a><a href="#services">دليل الخدمات</a><a href="#discover">أماكن مطروح</a><a href="#assistant">المساعد الذكي</a>
+        <a href="#reports">البلاغات</a><a href="#map-section">خريطة مطروح</a><a href="#admin">لوحة الإدارة</a>
+      </nav>
+      <a class="nav-cta" href="#reports">قدّم بلاغًا <span aria-hidden="true">←</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <img class="hero-image" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/20191112_165747jpg.jpg/1280px-20191112_165747jpg.jpg" alt="مشهد ساحلي في مرسى مطروح" fetchpriority="high" decoding="async"><div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <div class="eyebrow light"><span></span> بوابتك الرقمية لمطروح</div>
+          <h1>مطروح أقرب ليك</h1>
+          <p>اكتشف دليلًا منظمًا للخدمات، وتعرّف على مدن المحافظة، وشاركنا ملاحظاتك عبر تجربة رقمية واحدة.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#services">استكشف الخدمات <span aria-hidden="true">←</span></a><a class="button button-light" href="#reports">قدّم بلاغًا <span aria-hidden="true">←</span></a><a class="button button-ghost" href="#discover"><span class="sparkle" aria-hidden="true">✳</span> اكتشف مطروح</a></div>
+          <div class="hero-trust"><span class="avatar-stack"><i>م</i><i>ط</i><i>ر</i></span><span>تجربة رقمية تجريبية<br><b>مبنية حول احتياجاتك</b></span></div>
+        </div>
+        <div class="hero-note"><span class="note-icon">⌖</span><span><b>من الساحل إلى الواحة</b><small>مطروح... تنوع يجمعنا</small></span></div>
+      </div>
+      <div class="hero-bottom container"><span><a href="https://commons.wikimedia.org/wiki/File:20191112_165747jpg.jpg" target="_blank" rel="noopener noreferrer">الصورة: Imannaguib7</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></span><span class="scroll-hint">اكتشف المنصة <b>↓</b></span></div>
+    </section>
+
+    <section class="how-section section container" aria-labelledby="howTitle">
+      <div class="section-heading"><div><div class="eyebrow"><span></span> خدمات رقمية أوضح</div><h2 id="howTitle">خدمات تساعدك في خطوات بسيطة</h2><p>معلومات منظمة وتجربة موحدة — ضمن نموذج أولي لا يتصل بعد بالجهات الحكومية.</p></div></div>
+      <div class="how-grid">
+        <article class="how-card"><span class="how-number">01</span><div><h3>اعثر على المعلومة</h3><p>تصفّح دليل الخدمات والأماكن وابحث بكلمات بسيطة.</p></div><a href="#services" aria-label="انتقل إلى دليل الخدمات">←</a></article>
+        <article class="how-card"><span class="how-number">02</span><div><h3>أرسل ملاحظتك</h3><p>جرّب نموذج البلاغ واحفظ رقم التتبع للمتابعة في المنصة.</p></div><a href="#reports" aria-label="انتقل إلى نموذج البلاغ">←</a></article>
+        <article class="how-card"><span class="how-number">03</span><div><h3>تابع بوضوح</h3><p>استخدم رقم التتبع لمعرفة آخر تحديث مسجل للبلاغ.</p></div><a href="#tracking-section" aria-label="انتقل إلى متابعة البلاغ">←</a></article>
+      </div>
+    </section>
+
+    <section class="search-band">
+      <div class="container search-panel">
+        <div class="search-title"><span class="search-icon">⌕</span><div><strong>كيف نقدر نساعدك؟</strong><small>ابحث عن خدمة أو معلومة</small></div></div>
+        <form id="heroSearch" class="search-form"><label class="sr-only" for="heroSearchInput">ابحث عن خدمة</label><input id="heroSearchInput" placeholder="مثال: خدمات المرافق، التعليم..." autocomplete="off"><button type="submit">ابحث الآن <span>←</span></button></form>
+        <div class="search-shortcuts"><span>الأكثر بحثًا:</span><button data-search="صحة">الصحة</button><button data-search="مرافق">المرافق</button><button data-search="تعليم">التعليم</button></div>
+      </div>
+    </section>
+
+    <section class="quick-help container" aria-label="خدمات سريعة مفيدة">
+      <article><span class="quick-help-icon">١٢٣</span><div><strong>الإسعاف المصري العام</strong><small>أرقام عامة — راجع الجهات المحلية للحالات داخل مطروح</small></div><a href="tel:123" aria-label="الاتصال بالإسعاف على رقم 123">اتصل الآن <b>←</b></a></article>
+      <article><span class="quick-help-icon red">١٢٢</span><div><strong>الشرطة المصرية العامة</strong><small>للحالات التي تتطلب تدخلًا شرطيًا عاجلًا</small></div><a href="tel:122" aria-label="الاتصال بالشرطة على رقم 122">اتصل الآن <b>←</b></a></article>
+      <article><span class="quick-help-icon orange">١٨٠</span><div><strong>المطافئ والدفاع المدني</strong><small>رقم عام يمكن أن يختلف تفعيله حسب الجهة المحلية</small></div><a href="tel:180" aria-label="الاتصال بالمطافئ على رقم 180">اتصل الآن <b>←</b></a></article>
+    </section>
+
+    <section class="section container" id="services">
+      <div class="section-heading"><div><div class="eyebrow"><span></span> خدماتك في مكان واحد</div><h2>دليل الخدمات</h2><p>تصفّح فئات الخدمات المتاحة في المنصة التجريبية.</p></div><a class="text-link" id="showAllServices" href="#services-list">عرض جميع الخدمات <span>←</span></a></div>
+      <div class="category-row" id="categoryFilters" aria-label="تصفية حسب الفئة">
+        <button class="category-chip active" data-category="">كل الخدمات</button><button class="category-chip" data-category="خدمات مدنية">خدمات مدنية</button><button class="category-chip" data-category="إدارة محلية">إدارة محلية</button><button class="category-chip" data-category="مرافق">المرافق</button><button class="category-chip" data-category="صحة">الصحة</button><button class="category-chip" data-category="تعليم">التعليم</button><button class="category-chip" data-category="طوارئ وأمان">الطوارئ والأمان</button><button class="category-chip" data-category="نقل ومواصلات">المواصلات</button><button class="category-chip" data-category="سياحة وخدمات زائر">السياحة والزائر</button><button class="category-chip" data-category="خدمات اجتماعية">الخدمات الاجتماعية</button>
+      </div>
+      <div class="service-toolbar"><span id="serviceCount">جارٍ تحميل الخدمات...</span><label class="service-search"><span>⌕</span><input id="serviceSearch" type="search" placeholder="ابحث في الخدمات" aria-label="ابحث في الخدمات"></label></div>
+      <div class="service-grid" id="services-list" aria-live="polite"></div>
+    </section>
+
+    <section class="discover-section" id="discover">
+      <div class="container">
+        <div class="section-heading"><div><div class="eyebrow"><span></span> اكتشف مطروح وسيوة</div><h2>وجهات تستحق الاكتشاف</h2><p>من شواطئ المتوسط إلى واحة سيوة؛ ابدأ باختيار وجهتك ثم تصفّح دليل الأماكن.</p></div><span class="demo-pill">تحقق من تفاصيل الزيارة</span></div>
+        <div class="destination-highlights">
+          <article class="destination-card" onclick="if (!event.target.closest('.image-credit')) showDestinationDetails(this, 'مرسى مطروح')">
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/20191112_165747jpg.jpg/960px-20191112_165747jpg.jpg" alt="ساحل مرسى مطروح" loading="lazy" decoding="async">
+            <button class="destination-copy" type="button" data-destination-location="مرسى مطروح"><small>ساحل المتوسط</small><strong>مرسى مطروح</strong><span>شواطئ ومعالم ساحلية</span></button>
+            <span class="image-credit"><a href="https://commons.wikimedia.org/wiki/File:20191112_165747jpg.jpg" target="_blank" rel="noopener noreferrer">Imannaguib7</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></span>
+          </article>
+          <article class="destination-card" onclick="if (!event.target.closest('.image-credit')) showDestinationDetails(this, 'سيوة')">
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/%D9%8A%D9%88%D9%85_%D8%AC%D8%AF%D9%8A%D8%AF.jpg/960px-%D9%8A%D9%88%D9%85_%D8%AC%D8%AF%D9%8A%D8%AF.jpg" alt="شروق الشمس من جبل الدكرور في سيوة" loading="lazy" decoding="async">
+            <button class="destination-copy" type="button" data-destination-location="سيوة"><small>واحة وتراث</small><strong>سيوة</strong><span>طبيعة وتجارب ثقافية</span></button>
+            <span class="image-credit"><a href="https://commons.wikimedia.org/wiki/File:%D9%8A%D9%88%D9%85_%D8%AC%D8%AF%D9%8A%D8%AF.jpg" target="_blank" rel="noopener noreferrer">Adelbayoumi</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></span>
+          </article>
+          <article class="destination-card" onclick="if (!event.target.closest('.image-credit')) showDestinationDetails(this, 'العلمين')">
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Porto_marina_resort_and_spa.jpg/960px-Porto_marina_resort_and_spa.jpg" alt="ساحل البحر المتوسط قرب العلمين" loading="lazy" decoding="async">
+            <button class="destination-copy" type="button" data-destination-location="العلمين"><small>ساحل شمالي</small><strong>العلمين</strong><span>مدينة ساحلية ومعالم تاريخية</span></button>
+            <span class="image-credit"><a href="https://commons.wikimedia.org/wiki/File:Porto_marina_resort_and_spa.jpg" target="_blank" rel="noopener noreferrer">Noornenay</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></span>
+          </article>
+        </div>
+        <div class="section-heading place-catalog-heading"><div><h2>دليل الأماكن والأنشطة</h2><p>ابحث حسب نوع الوجهة أو المنطقة. معلومات التشغيل تحتاج مراجعة من مصادر محلية موثوقة.</p></div></div>
+        <div class="place-toolbar"><label><span>⌕</span><input id="placeSearch" type="search" placeholder="ابحث عن شاطئ أو واحة أو معلم"></label><select id="placeCategory" aria-label="نوع المكان"><option value="">كل أنواع الأماكن</option><option>شواطئ</option><option>شواطئ ومعالم</option><option>ثقافة وأثر</option><option>واحات</option><option>مدن ومعالم</option><option>مستشفيات</option></select><select id="placeLocation" aria-label="منطقة المكان"><option value="">كل المدن والمناطق</option><option>مرسى مطروح</option><option>العلمين</option><option>سيوة</option><option>سيدي براني</option><option>السلوم</option><option>النجيلة</option></select></div>
+        <div class="place-filter-row" id="placeFilterRow" aria-label="فلاتر دليل الأماكن">
+          <button type="button" class="place-filter-chip active" data-place-category="" data-place-label="كل الأماكن">كل الأماكن <b>0</b></button>
+          <button type="button" class="place-filter-chip" data-place-category="شواطئ" data-place-label="الشواطئ">الشواطئ <b>0</b></button>
+          <button type="button" class="place-filter-chip" data-place-category="ثقافة وأثر" data-place-label="الأثر والثقافة">الأثر والثقافة <b>0</b></button>
+          <button type="button" class="place-filter-chip" data-place-category="واحات" data-place-label="الواحات">الواحات <b>0</b></button>
+          <button type="button" class="place-filter-chip" data-place-category="مدن ومعالم" data-place-label="مدن ومعالم">مدن ومعالم <b>0</b></button>
+          <button type="button" class="place-filter-chip" data-place-category="مستشفيات" data-place-label="المستشفيات">المستشفيات <b>0</b></button>
+        </div>
+        <div class="place-result-heading"><strong id="placeResultCount">جارٍ تحميل الأماكن...</strong><span id="placeActiveFilter">كل أنواع الأماكن</span></div>
+        <div class="place-grid" id="placeGrid" aria-live="polite"></div>
+        <p class="place-disclaimer">الموقع والمسار والافتتاح والمرافق ليست معلومات تشغيلية مؤكدة؛ استخدمها للتخطيط فقط وتحقق من جهة الزيارة الرسمية.</p>
+      </div>
+    </section>
+
+    <section class="stats-section">
+      <div class="container stats-inner">
+        <div class="stats-intro"><div class="eyebrow light"><span></span> مطروح بالأرقام</div><h2>محافظة من<br>طبيعة استثنائية.</h2><p>بيانات تعريفية تقريبية لأغراض العرض فقط؛ ليست إحصاءات رسمية.</p></div>
+        <div class="stat-card"><span class="stat-icon">⌖</span><strong>٨</strong><b>مراكز ومدن</b><small>عينة توضيحية</small></div>
+        <div class="stat-card"><span class="stat-icon">≈</span><strong>٤٥٠<span>كم</span></strong><b>امتداد ساحلي</b><small>قيمة تعريفية تقريبية</small></div>
+        <div class="stat-card"><span class="stat-icon">✳</span><strong>١</strong><b>واحة سيوة</b><small>بيانات غير رسمية</small></div>
+      </div>
+      <div class="stats-foot container">أرقام تقريبية للعرض التوضيحي — لا تمثل بيانات حكومية معتمدة</div>
+    </section>
+
+    <section class="section container split-section" id="assistant">
+      <div class="assistant-intro"><div class="eyebrow"><span></span> مساعدك الرقمي</div><h2>إجابة واضحة،<br>في الوقت المناسب.</h2><p>اسأل عن المنصة أو دليل الخدمات والأماكن. تظهر التفاصيل ومصادرها المتاحة، ونوضح عندما لا تكون المعلومة مسجلة.</p><div class="safe-note"><span>✳</span><span><b>معلومات مسؤولة</b><small>لا نخمن الإجراءات أو الرسوم الرسمية.</small></span></div></div>
+      <div class="chat-card">
+        <div class="chat-header"><div class="assistant-avatar">✳</div><div><strong>مساعد خدمات مطروح</strong><small><i class="online-dot"></i> إجابات من دليل المنصة؛ وقد تستخدم AI عند إعداده</small></div><span class="chat-more">•••</span></div>
+        <div class="chat-messages" id="chatMessages" aria-live="polite"><div class="message assistant-message"><span class="message-avatar">✳</span><div><p>أهلًا بك! أنا مساعد المنصة التجريبية. يمكنني توضيح طريقة استخدام الموقع، لكن لا أملك إجراءات حكومية موثقة.</p><small>الآن</small></div></div><div class="suggestions"><button>هل البلاغات تصل للمحافظة؟</button><button>كيف أتابع بلاغي؟</button></div></div>
+        <form id="chatForm" class="chat-input"><label class="sr-only" for="chatQuestion">اكتب سؤالك</label><input id="chatQuestion" placeholder="اكتب سؤالك هنا..." maxlength="1000" required><button aria-label="إرسال السؤال" type="submit">➤</button></form>
+        <div class="chat-foot">المساعد التجريبي لا يقدم استشارات حكومية رسمية.</div>
+      </div>
+    </section>
+
+    <section class="report-section" id="reports"><div class="container report-layout">
+      <div class="report-copy"><div class="eyebrow light"><span></span> صوتك يصنع الفرق</div><h2>لاحظت مشكلة<br>في منطقتك؟</h2><p>سجّل بلاغًا تجريبيًا وتابع حالته برقم مرجعي. هذه التجربة لا ترسل البلاغات إلى المحافظة.</p>
+        <div class="report-perks"><div><span>01</span><b>سجّل التفاصيل</b><small>اختر المركز واكتب وصفًا واضحًا</small></div><div><span>02</span><b>احتفظ برقم التتبع</b><small>استخدمه لمتابعة حالة البلاغ</small></div></div>
+        <div class="demo-alert">ⓘ بلاغات هذه النسخة للعرض فقط ولا تصل إلى الجهات الحكومية.</div>
+      </div>
+      <div class="report-card"><div class="form-heading"><div><h3>تسجيل بلاغ تجريبي</h3><p>الحقول بعلامة <i>*</i> مطلوبة</p></div><span class="form-icon">↗</span></div>
+        <form id="reportForm">
+          <div class="form-row"><label>الاسم <span class="optional">اختياري</span><input name="citizen_name" maxlength="120" placeholder="الاسم (اختياري)"></label><label>رقم الهاتف <span class="optional">اختياري</span><input name="phone" maxlength="30" inputmode="tel" placeholder="01xxxxxxxxx"></label></div>
+          <div class="form-row"><label>المدينة أو المركز <i>*</i><select name="location_name" required><option value="">اختر المدينة أو المركز</option><option>مرسى مطروح</option><option>الحمام</option><option>العلمين</option><option>الضبعة</option><option>النجيلة</option><option>سيدي براني</option><option>السلوم</option><option>سيوة</option></select></label><label>فئة المشكلة <i>*</i><select name="category" required><option value="">اختر الفئة</option><option>نظافة</option><option>إنارة</option><option>طرق</option><option>مياه</option><option>صرف صحي</option><option>بيئة</option><option>خدمات عامة</option><option>إشغالات</option><option>أخرى</option></select></label></div>
+          <label>وصف المشكلة <i>*</i><textarea name="description" required minlength="10" maxlength="3000" rows="3" placeholder="اكتب وصفًا مختصرًا وواضحًا..."></textarea></label>
+          <div class="form-row location-upload"><label>إرفاق صورة <span class="optional">اختياري · حتى 5MB</span><span class="file-control"><span>＋</span><span id="fileName">أضف صورة (JPG, PNG, WEBP)</span><input id="reportImage" name="image" type="file" accept="image/jpeg,image/png,image/webp"></span></label><label>الموقع على الخريطة <span class="optional">اختياري</span><button type="button" class="location-button" id="useLocation">⌖ &nbsp; تحديد موقعي الحالي</button></label></div>
+          <input type="hidden" name="latitude"><input type="hidden" name="longitude">
+          <button type="submit" class="button button-primary submit-report">إرسال البلاغ التجريبي <span>←</span></button><div class="form-result" id="reportResult" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div></section>
+
+    <section class="tracking-section" id="tracking-section"><div class="container tracking-inner"><div><div class="eyebrow"><span></span> متابعة البلاغات</div><h2>هل لديك رقم تتبع؟</h2><p>أدخل الرقم الذي حصلت عليه عند تسجيل البلاغ التجريبي.</p></div><form id="trackForm" class="track-form"><label class="sr-only" for="trackingNumber">رقم التتبع</label><input id="trackingNumber" placeholder="مثال: MTR-A1B2C3D4E5" required><button type="submit">تحقق من الحالة <span>←</span></button><div id="trackingResult" class="tracking-result" aria-live="polite"></div></form></div></section>
+
+    <section class="community-section section container" id="community-insights">
+      <div class="section-heading"><div><div class="eyebrow"><span></span> مؤشرات مجتمعية</div><h2>ما الذي يحتاج اهتمامًا؟</h2><p>ملخص البلاغات خلال آخر ٣٠ يومًا، دون أسماء أو أرقام هواتف أو مواقع دقيقة.</p></div><span class="demo-pill" id="insightsLabel">بيانات تجريبية</span></div>
+      <div class="community-overview" id="communityOverview" aria-live="polite"><div class="community-stat">جارٍ تحميل المؤشرات...</div></div>
+      <div class="insights-grid"><article class="insight-card"><h3>البلاغات حسب المركز</h3><div id="locationInsights"></div></article><article class="insight-card"><h3>أكثر أنواع المشكلات</h3><div id="categoryInsights"></div></article></div>
+      <p class="insights-note">هذه المؤشرات تساعد على رؤية الأنماط العامة فقط، ولا تثبت سبب المشكلة أو مستوى الخدمة. الأرقام المعروضة في هذه النسخة توضيحية.</p>
+    </section>
+
+     <section class="section map-section container" id="map-section">
+<div class="section-heading"><div><div class="eyebrow"><span></span> استكشف المحافظة</div><h2>خريطة مطروح</h2><p>تجميع البلاغات المسجلة عند مراكز المناطق التقريبية.</p></div><label class="map-filter">تصفية بلاغات حسب الفئة <select id="mapCategory"><option value="">كل الفئات</option><option>نظافة</option><option>إنارة</option><option>طرق</option><option>مياه</option><option>صرف صحي</option><option>بيئة</option><option>خدمات عامة</option><option>إشغالات</option><option>أخرى</option></select></label></div><div class="map-wrap"><div id="map" role="application" aria-label="خريطة توضيحية لمراكز ومدن مطروح"></div><div class="map-legend"><span><i class="legend-dot"></i> مركز أو مدينة تقريبي</span><span><i class="legend-ring"></i> عدد البلاغات المسجلة</span></div></div><p class="map-caption">الخريطة من OpenStreetMap. مراكز المدينة تقريبية، والأعداد من سجلات المنصة وليست إحصاءات رسمية.</p></section>
+
+    <section class="news-section"><div class="container"><div class="section-heading"><div><div class="eyebrow"><span></span> من أخبار المنصة</div><h2>إعلانات وتحديثات</h2><p>محتوى تجريبي يوضح شكل الإعلانات داخل المنصة.</p></div><span class="demo-pill">عينات تجريبية</span></div><div class="news-grid"><article class="news-card"><span class="news-tag">تحديث المنصة</span><time>عينة توضيحية</time><h3>إطلاق الدليل الرقمي للخدمات</h3><p>نموذج تجريبي لتنظيم معلومات الخدمات في مكان واحد.</p><a href="#services">استكشف الدليل <span>←</span></a></article><article class="news-card"><span class="news-tag turquoise">مشاركة مجتمعية</span><time>عينة توضيحية</time><h3>صوتك يساهم في تحسين التجربة</h3><p>يمكنك اختبار نموذج البلاغات ومتابعة رقم التتبع داخل المنصة.</p><a href="#reports">تعرّف على البلاغات <span>←</span></a></article><article class="news-card image-news"><div class="news-photo"></div><span class="news-tag">عن مطروح</span><time>معلومة تعريفية</time><h3>ساحل وواحة في محافظة واحدة</h3><p>محتوى تعريفي بصري ضمن النموذج الأولي للمنصة.</p><a href="#map-section">استكشف الخريطة <span>←</span></a></article></div></div></section>
+
+    <section class="admin-section section container" id="admin"><div class="section-heading"><div><div class="eyebrow"><span></span> مساحة الإدارة</div><h2>لوحة إدارة تجريبية</h2><p>الدخول متاح للمسؤول الذي أُعدّت بياناته في ملف البيئة.</p></div><span class="demo-pill">محمية بتسجيل الدخول</span></div>
+      <div class="admin-login" id="adminLogin"><form id="loginForm"><label>اسم المستخدم<input name="username" autocomplete="username" required></label><label>كلمة المرور<input name="password" type="password" autocomplete="current-password" required></label><button class="button button-primary">دخول آمن <span>←</span></button><div id="loginMessage" class="form-result" role="status"></div></form></div>
+      <div class="admin-dashboard hidden" id="adminDashboard"><div class="admin-toolbar"><h3>متابعة احتياجات المواطنين</h3><div class="admin-actions"><button class="button button-outline" id="exportReports">تنزيل تقرير منقّح CSV</button><button class="button button-outline" id="logoutButton">تسجيل الخروج</button></div></div><p class="admin-privacy-note">التقرير المنزّل لا يتضمن الأسماء أو الهواتف أو الوصف الحر أو الإحداثيات. راجع البلاغات قبل اتخاذ أي قرار.</p><div id="adminStats" class="admin-stats"></div><div class="admin-analytics"><article class="analytics-chart" id="statusChart"></article><article class="analytics-chart" id="locationChart"></article><article class="analytics-chart" id="categoryChart"></article><article class="analytics-chart" id="monthlyChart"></article><article class="analytics-chart" id="repeatedChart"></article></div><div class="admin-filters"><input id="adminSearch" placeholder="بحث برقم التتبع أو الوصف"><select id="adminStatus"><option value="">كل الحالات</option><option value="new">جديد</option><option value="under_review">قيد المراجعة</option><option value="in_progress">جارٍ العمل</option><option value="resolved">تم الحل</option></select><select id="adminPriority"><option value="">كل الأولويات</option><option value="urgent">عاجل</option><option value="high">مرتفع</option><option value="normal">عادي</option></select><select id="adminCategory"><option value="">كل الفئات</option><option>نظافة</option><option>إنارة</option><option>طرق</option><option>مياه</option><option>إشغالات</option><option>أخرى</option></select><select id="adminLocation"><option value="">كل المدن</option><option>مرسى مطروح</option><option>الحمام</option><option>العلمين</option><option>الضبعة</option><option>النجيلة</option><option>سيدي براني</option><option>السلوم</option><option>سيوة</option></select><button class="button button-outline" id="applyAdminFilters">تطبيق التصفية</button></div><div class="table-scroll"><table><thead><tr><th>رقم المتابعة</th><th>الفئة</th><th>المركز</th><th>وصف البلاغ</th><th>التاريخ</th><th>الأولوية</th><th>جهة المتابعة</th><th>الحالة</th><th>إجراءات</th></tr></thead><tbody id="adminReports"></tbody></table></div><div class="admin-services"><h3>إضافة خدمة للدليل</h3><form id="serviceForm" class="service-admin-form"><input name="title" aria-label="اسم الخدمة" placeholder="اسم الخدمة" required><select name="category" aria-label="فئة الخدمة" required><option value="">الفئة</option><option>خدمات مدنية</option><option>إدارة محلية</option><option>مرافق</option><option>صحة</option><option>تعليم</option><option>طوارئ وأمان</option><option>نقل ومواصلات</option><option>سياحة وخدمات زائر</option><option>خدمات اجتماعية</option></select><textarea name="description" aria-label="وصف الخدمة" placeholder="وصف الخدمة والمعلومات التي تم التحقق منها" required></textarea><input name="office" aria-label="جهة تقديم الخدمة" placeholder="جهة تقديم الخدمة"><input name="contact" aria-label="وسيلة التواصل" placeholder="وسيلة تواصل منشورة"><input name="working_hours" aria-label="ساعات العمل" placeholder="ساعات العمل المعلنة"><textarea name="required_documents" aria-label="المستندات المطلوبة" placeholder="المستندات المطلوبة — كل مستند في سطر"></textarea><textarea name="application_steps" aria-label="خطوات التقديم" placeholder="خطوات التقديم — كل خطوة في سطر"></textarea><input name="official_source" type="url" aria-label="رابط المصدر الرسمي" placeholder="رابط مصدر رسمي (https://...)"><label><input name="is_verified" type="checkbox"> تحققت من المصدر الرسمي</label><button class="button button-primary" type="submit">إضافة إلى الدليل</button></form><div id="serviceAdminResult" class="form-result" role="status"></div></div><div class="admin-services"><h3>إضافة مكان أو وجهة سياحية</h3><form id="placeForm" class="place-admin-form"><input name="name" placeholder="اسم المكان" required><select name="category" required><option value="">الفئة</option><option>شواطئ</option><option>شواطئ ومعالم</option><option>ثقافة وأثر</option><option>واحات</option><option>مدن ومعالم</option><option>مستشفيات</option></select><select name="location_name" required><option value="">المنطقة</option><option>مرسى مطروح</option><option>العلمين</option><option>الحمام</option><option>سيوة</option><option>الضبعة</option></select><textarea name="description" placeholder="الوصف الموثق فقط" required></textarea><input name="official_source" placeholder="رابط مصدر رسمي موثوق"><label><input name="is_verified" type="checkbox"> تم التحقق من المصدر الرسمي</label><button class="button button-primary">إضافة المكان للدليل</button></form><div id="placeAdminResult" class="form-result" role="status"></div></div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-main"><a class="brand footer-brand" href="#home"><span class="brand-mark">⌁</span><span><strong>خدمات مطروح</strong><small>منصة الخدمات الرقمية</small></span></a><p>تجربة رقمية تجريبية لخدمة مجتمع مطروح.<br>ليست قناة حكومية رسمية.</p><div class="footer-links"><a href="#services">دليل الخدمات</a><a href="#reports">تسجيل بلاغ</a><a href="#map-section">الخريطة</a></div></div><div class="container footer-bottom"><span>© ٢٠٢٥ خدمات مطروح — نموذج أولي تجريبي</span><span>صُمّم لخدمة المواطن <b>♥</b></span></div></footer>
+  <dialog class="service-dialog" id="serviceDialog" aria-labelledby="serviceDialogTitle">
+    <div class="service-dialog-header"><div><span class="service-dialog-category"></span><h2 class="service-dialog-title" id="serviceDialogTitle"></h2></div><button type="button" class="dialog-close" aria-label="إغلاق">×</button></div>
+    <span class="service-dialog-status"></span>
+    <p class="service-dialog-description"></p>
+    <div class="service-dialog-grid"><section><h3>المستندات المطلوبة</h3><ul class="service-dialog-documents"></ul></section><section><h3>خطوات التنفيذ</h3><ol class="service-dialog-steps"></ol></section></div>
+    <div class="service-dialog-meta">
+      <div><strong>جهة تقديم الخدمة</strong><p class="service-dialog-office"></p></div>
+      <div><strong>وسيلة التواصل</strong><p class="service-dialog-contact"></p></div>
+      <div><strong>ساعات العمل</strong><p class="service-dialog-hours"></p></div>
+      <div><strong>المصدر الرسمي</strong><p><a class="service-dialog-source" target="_blank" rel="noopener noreferrer" hidden></a><span class="service-dialog-no-source"></span></p></div>
+    </div>
+    <p class="service-dialog-completeness" role="status" hidden></p>
+    <div class="service-dialog-warning">لا تتوفر تفاصيل كاملة لهذا السجل. راجع البوابة الحكومية الرسمية لمعرفة إجراءات الخدمة قبل تقديم المستندات أو دفع الرسوم.</div>
+  </dialog>
+  <dialog class="place-dialog" id="placeDialog" aria-labelledby="placeDialogName">
+    <div class="place-dialog-header"><div><span class="place-dialog-category"></span><h2 class="place-dialog-name" id="placeDialogName"></h2></div><button type="button" class="place-dialog-close" aria-label="إغلاق">×</button></div>
+    <p class="place-dialog-description"></p>
+    <div class="place-dialog-grid"><section><h3>أهم ما يميز المكان</h3><ul class="place-dialog-highlights"></ul></section><section><h3>المرافق والخدمات</h3><ul class="place-dialog-facilities"></ul></section></div>
+    <div class="place-dialog-meta"><div><strong>أفضل وقت للتخطيط</strong><p class="place-dialog-time"></p></div><div><strong>المصدر الرسمي</strong><p><a class="place-dialog-source" target="_blank" rel="noopener noreferrer" hidden></a><span class="place-dialog-no-source"></span></p></div></div>
+    <div class="place-dialog-warning">لا تتوفر تفاصيل كاملة عن الزيارة في هذا السجل. راجع الجهة المختصة قبل التخطيط للزيارة.</div>
+  </dialog>
+  <dialog class="destination-dialog" id="destinationDialog" aria-labelledby="destinationDialogName">
+    <button type="button" class="destination-dialog-close" aria-label="إغلاق">×</button>
+    <img class="destination-dialog-image" src="" alt="">
+    <div class="destination-dialog-body">
+      <span class="destination-dialog-eyebrow"></span>
+      <h2 class="destination-dialog-name" id="destinationDialogName"></h2>
+      <p class="destination-dialog-description"></p>
+      <p class="destination-dialog-source-row"><a class="destination-dialog-source" target="_blank" rel="noopener noreferrer" hidden></a></p>
+      <div class="destination-dialog-places" aria-live="polite"></div>
+      <button type="button" class="button button-primary destination-dialog-all">عرض جميع الأماكن في الدليل</button>
+    </div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="/static/app.js?v=4"></script>
+</body>
+</html>

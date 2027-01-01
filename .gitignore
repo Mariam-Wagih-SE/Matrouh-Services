@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+matrouh_demo.db
+*.db
+uploads/*
+!uploads/.gitkeep
